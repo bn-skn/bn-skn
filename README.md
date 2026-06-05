@@ -11,21 +11,21 @@ Rare combo: HSE Financial Engineering Master's + hands-on agentic infrastructure
 
 - **Multi-agent pipelines** on Claude Agent SDK — 21-agent commercial real estate analyst in production (NDA client, 12-month recurring engagement)
 - - **LLM cost & reliability engineering** — rebuilt Along/Smrzr pipeline: reliability 93%→99%, API cost −63%, NPS +17
-  - - **Voice AI** — OpenAI Realtime API + WebRTC, hardened with anti-injection guards, CSP, fail2ban, Let's Encrypt
-    - - **Self-hosted inference** — Qwen 3 30B via Ollama with custom QueueService for single-threaded LLMs
-      - - **Automation workflows** — n8n, Make, Zapier in production; content pipeline filtering ~2000 sources → 25–50 curated articles/day
+- - **Voice AI** — OpenAI Realtime API + WebRTC, hardened with anti-injection guards, CSP, fail2ban, Let's Encrypt
+- - **Self-hosted inference** — Qwen 3 30B via Ollama with custom QueueService for single-threaded LLMs
+- - **Automation workflows** — n8n, Make, Zapier in production; content pipeline filtering ~2000 sources → 25–50 curated articles/day
        
-        - ---
+- ---
 
-        ## Featured Projects
+  ## Featured Projects
 
-        | Project | What it is |
-        |---|---|
-        | [voice-ai-assistant](https://github.com/bn-skn/voice-ai-assistant) | Next.js 15 + React 19 voice agent on OpenAI Realtime API & WebRTC. Multi-stage Docker, production-hardened. MIT |
-        | [claude-subteams](https://github.com/bn-skn/claude-subteams) | Claude Code plugin — 53 skills, 14 subagents incl. cross-model review (GPT + Claude). Distributed via private marketplace |
-        | [local-chat](https://github.com/bn-skn/local-chat) | Self-hosted chat over Qwen 3 30B + Ollama. Custom QueueService, React/Vite frontend, Docker Compose |
+  | Project | What it is |
+  |---|---|
+  | [voice-ai-assistant](https://github.com/bn-skn/voice-ai-assistant) | Next.js 15 + React 19 voice agent on OpenAI Realtime API & WebRTC. Multi-stage Docker, production-hardened. MIT |
+  | [claude-subteams](https://github.com/bn-skn/claude-subteams) | Claude Code plugin — 53 skills, 14 subagents incl. cross-model review (GPT + Claude). Distributed via private marketplace |
+  | [local-chat](https://github.com/bn-skn/local-chat) | Self-hosted chat over Qwen 3 30B + Ollama. Custom QueueService, React/Vite frontend, Docker Compose |
 
-        ---
+  ---
 
         ## Core Stack
 
