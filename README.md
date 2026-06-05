@@ -25,44 +25,44 @@ Rare combo: HSE Financial Engineering Master's + hands-on agentic infrastructure
   | [claude-subteams](https://github.com/bn-skn/claude-subteams) | Claude Code plugin — 53 skills, 14 subagents incl. cross-model review (GPT + Claude). Distributed via private marketplace |
   | [local-chat](https://github.com/bn-skn/local-chat) | Self-hosted chat over Qwen 3 30B + Ollama. Custom QueueService, React/Vite frontend, Docker Compose |
 
-  ---
+---
 
-        ## Core Stack
+## Core Stack
 
-        ```
-        Agentic AI   Claude Agent SDK · OpenAI APIs · MCP servers · multi-agent orchestration · RAG · eval pipelines
-        Backend      TypeScript · Node.js 22 · Python · Express · Docker · systemd · CI/CD
-        Data         PostgreSQL · SQLite (WAL + FTS5) · Drizzle ORM · Supabase
-        Frontend     React 19 · Next.js 15 · Astro 5/6
-        Models       Anthropic Claude · OpenAI GPT + Realtime API · Gemini · Qwen · OpenRouter
-        Automation   n8n · Make · Zapier
-        ```
+```
+Agentic AI   Claude Agent SDK · OpenAI APIs · MCP servers · multi-agent orchestration · RAG · eval pipelines
+Backend      TypeScript · Node.js 22 · Python · Express · Docker · systemd · CI/CD
+Data         PostgreSQL · SQLite (WAL + FTS5) · Drizzle ORM · Supabase
+Frontend     React 19 · Next.js 15 · Astro 5/6
+Models       Anthropic Claude · OpenAI GPT + Realtime API · Gemini · Qwen · OpenRouter
+Automation   n8n · Make · Zapier
+```
 
-        ---
+---
 
-        ## Experience
+## Experience
 
-        **[Articortex](https://articortex.ru)** — Founder & AI Engineer *(Jun 2024 – present)*
-        Own AI engineering practice. 14+ paid projects across fintech, real estate, e-commerce, education.
+**[Articortex](https://articortex.ru)** — Founder & AI Engineer *(Jun 2024 – present)*
+Own AI engineering practice. 14+ paid projects across fintech, real estate, e-commerce, education.
 
-        **Along (SaaS Smrzr)** — Lead AI Engineer *(Jan 2024 – Jun 2024)*
-        Rebuilt LLM pipeline: reliability 93%→99%, cost −63%, NPS +17pts.
+**Along (SaaS Smrzr)** — Lead AI Engineer *(Jan 2024 – Jun 2024)*
+Rebuilt LLM pipeline: reliability 93%→99%, cost −63%, NPS +17pts.
 
-        **Independent AI Integrator** *(Dec 2022 – Mar 2024)*
-        SMB AI integrations: Zapier/Make automations, Telegram bots, voice assistant prototypes.
+**Independent AI Integrator** *(Dec 2022 – Mar 2024)*
+SMB AI integrations: Zapier/Make automations, Telegram bots, voice assistant prototypes.
 
-        ---
+---
 
-        ## Education
+## Education
 
-        🎓 HSE University — Master's, Financial Engineering (2023–2025)
-        🎓 HSE University — Bachelor's, Business Informatics (2019–2023)
+🎓 HSE University — Master's, Financial Engineering (2023–2025)
+🎓 HSE University — Bachelor's, Business Informatics (2019–2023)
 
-        ---
+---
 
-        ## Contact
+## Contact
 
-        📧 bogdanshishkinn@gmail.com
-        💼 [LinkedIn](https://linkedin.com/in/bogdan-shishkin-70218a304)
-        🌐 [articortex.ru](https://articortex.ru)
-        ✈️ Remote · Open to Dubai relocation 2026
+📧 bogdanshishkinn@gmail.com
+💼 [LinkedIn](https://linkedin.com/in/bogdan-shishkin-70218a304)
+🌐 [articortex.ru](https://articortex.ru)
+✈️ Remote · Open to Dubai relocation 2026
